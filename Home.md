@@ -6,5 +6,5 @@
 * https://habr.com/post/125799/
 * https://stfalcon.com/ru/blog/post/GitHub-manual-for-non-technical-entrepreneurs
 
-***
+## Сервисы
 * https://startpack.ru/application/github/alternatives
