@@ -4,6 +4,7 @@
 * https://github.com/dderevjanik/Github-vscode-icons + https://dderevjanik.github.io/vscode-icons-js-example/
 * https://github.com/Justineo/GitHub-hovercard
 2. https://github.com/Kikobeats/awesome-Github
+* https://github.com/cezaraugusto/github-template-guidelines (https://shields.io/)
 ***
 * https://github.com/git/git
 * https://git-scm.com/downloads/guis
