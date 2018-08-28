@@ -1,3 +1,6 @@
+## 15 советов по работе с Github
+* https://habr.com/company/mailru/blog/359246/
+***
 * https://github.com/git/git
 * https://git-scm.com/downloads/guis
 * https://habr.com/post/125799/
