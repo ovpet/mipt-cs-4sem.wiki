@@ -1,5 +1,9 @@
 ## 15 советов по работе с Github
-* https://habr.com/company/mailru/blog/359246/
+0. https://pages.github.com/
+1. https://habr.com/company/mailru/blog/359246/
+* https://github.com/dderevjanik/Github-vscode-icons + https://dderevjanik.github.io/vscode-icons-js-example/
+* https://github.com/Justineo/GitHub-hovercard
+2. https://github.com/Kikobeats/awesome-Github
 ***
 * https://github.com/git/git
 * https://git-scm.com/downloads/guis
